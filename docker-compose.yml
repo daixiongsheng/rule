@@ -1,0 +1,8 @@
+services:
+  rule-server:
+    build: .
+    container_name: rule-server
+    image: rule-server:latest
+    ports:
+      - "29800:80"
+    restart: unless-stopped
